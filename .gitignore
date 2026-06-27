@@ -1,0 +1,13 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+Junior_AI_Developer_Knowledge_Base_Full.pdf
+Lab4_ERD_Visio_SQL.pdf
